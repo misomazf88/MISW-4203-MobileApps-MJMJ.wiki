@@ -5,7 +5,7 @@
 
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-|MISW4201-202114-Grupo31 |https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ | Contiene código fuente de la aplicación Android |
+|MISW-4203-MobileApps-MJMJ |https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ | Contiene código fuente de la aplicación Android |
 
   
 ### Ramas
