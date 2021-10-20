@@ -2,7 +2,7 @@
 ---
 
   
-### Estimación de Información
+### Estimación de Esfuerzo
 ---
   
 
