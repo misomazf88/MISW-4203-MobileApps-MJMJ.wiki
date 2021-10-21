@@ -1,5 +1,6 @@
 ### Semana 1
 ---
+[Primer encuentro Inception](https://youtu.be/G14GpLdlUPU)
 
   
 ### Semana 2
