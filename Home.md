@@ -7,3 +7,10 @@
 | Juan Jose Chiroque | j.chiroque@uniandes.edu.co |
 | Jhonnatan E. Zamudio P. | j.zamudiop@uniandes.edu.co |
 | Miguel Angel Zapata Fraile | ma.zapataf@uniandes.edu.co |
+
+### Acuerdos
+![image](https://user-images.githubusercontent.com/78182551/138199353-6eaa8d1e-b895-41ba-8923-e3bd2b49ac06.png)
+
+### Encuentros
+![image](https://user-images.githubusercontent.com/78182551/138199659-6a4c8653-0ba1-45a5-857f-aa416c9ac03c.png)
+
