@@ -4,7 +4,7 @@
 | [HU-00-01](HU-00-01) | SplashScreen | Como usuario quiero ver una pantalla de inicio con el fin de ver la versión de la aplicación para saber si se encuentra con todas las funcionalidades | Development Team |
 | [HU-00-02](HU-00-02) | Configuración inicial | Como usuario quiero poder seleccionar el tipo de rol para poder realizar las acciones autorizadas en cada uno | Development Team |
 | [HU-00-03](HU-00-03) | Dashboard | Como usuario quiero tener una dashboard que me permita navegar fácilmente entre álbumes, artistas y coleccionistas para tener una mejor experiencia de usuario | Development Team |
-| [HU-01](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/wiki/Inception#historias-de-usuario) | Consultar Catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | Development Team |
+| [HU-01](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/wiki/Inception#historias-de-usuario/HU-01) | Consultar Catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | Development Team |
 
 ---
 
