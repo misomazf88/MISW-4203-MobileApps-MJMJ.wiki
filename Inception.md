@@ -5,6 +5,10 @@
 | [HU-00-02](HU-00-02) | Configuración inicial | Como usuario quiero poder seleccionar el tipo de rol para poder realizar las acciones autorizadas en cada uno | Development Team |
 | [HU-00-03](HU-00-03) | Dashboard | Como usuario quiero tener una dashboard que me permita navegar fácilmente entre álbumes, artistas y coleccionistas para tener una mejor experiencia de usuario | Development Team |
 | [HU-01](HU-01) | Consultar Catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. | Development Team |
+| [HU-02](HU-02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. | Development Team |
+| [HU-03](HU-03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | Development Team |
+| [HU-04](HU-04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | Development Team |
+| [HU-05](HU-05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | Development Team |
 
 ---
 
