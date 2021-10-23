@@ -9,6 +9,9 @@
 | [HU-03](HU-03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | Development Team |
 | [HU-04](HU-04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | Development Team |
 | [HU-05](HU-05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | Development Team |
+| [HU-06](HU-06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | Development Team |
+| [HU-07](HU-07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | Development Team |
+| [HU-08](HU-08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | Development Team |
 
 ---
 
