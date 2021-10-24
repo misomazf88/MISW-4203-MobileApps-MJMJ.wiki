@@ -1,4 +1,10 @@
 # MISW-4203-MobileApps-MJMJ
+### Pasos para acceder correctamente al tablero
+1. Para la gestión de este proyecto mediante metodología ágil se empleo un plugin de ZenHu.
+2. Se debe descargar la siguiente extensión https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd/related
+3. Ingresar a la pestaña ZenHub donde podrá visualizar toda la información del tablero con sus respectivas tareas.
+
+
 ### Integrantes
 
 | Nombre                  | Correo                     |
