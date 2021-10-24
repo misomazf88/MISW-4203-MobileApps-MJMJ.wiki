@@ -2,7 +2,8 @@
 ### Pasos para acceder correctamente al tablero
 1. Para la gestión de este proyecto mediante metodología ágil se empleo un plugin de ZenHub.
 2. Se debe descargar la siguiente extensión https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd/related
-3. Ingresar a la pestaña ZenHub donde podrá visualizar toda la información del tablero con sus respectivas tareas.
+3. Después de instalar correctamente el plugin, debe actualizar la pagina para que sea visible la pestaña del plugin ZenHub
+4. Ingresar a la pestaña ZenHub donde podrá visualizar toda la información del tablero con sus respectivas tareas.
 
 
 ### Integrantes
@@ -12,7 +13,7 @@
 | Sonia Milena Castillo C. | sm.castillo@uniandes.edu.co |
 | Juan Jose Chiroque | j.chiroque@uniandes.edu.co |
 | Jhonnatan E. Zamudio P. | j.zamudiop@uniandes.edu.co |
-| Miguel Angel Zapata Fraile | ma.zapataf@uniandes.edu.co |
+| Miguel Ángel Zapata Fraile | ma.zapataf@uniandes.edu.co |
 
 ### Acuerdos
 ![image](https://user-images.githubusercontent.com/78182551/138199353-6eaa8d1e-b895-41ba-8923-e3bd2b49ac06.png)
