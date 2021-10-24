@@ -1,4 +1,5 @@
 ### Historias de Usuario
+---
 | Identificador      | Nombre       | Descripción     |    Responsable    |
 |--------------------|--------------|-----------------|-------------------|
 | [HU-00-01](HU-00-01) | SplashScreen | Como usuario quiero ver una pantalla de inicio con el fin de ver la versión de la aplicación para saber si se encuentra con todas las funcionalidades | Development Team |
@@ -13,8 +14,6 @@
 | [HU-07](HU-07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | Development Team |
 | [HU-08](HU-08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | Development Team |
 
----
-
 ### Backlog
 ---
 Para visualizar el Product Backlog, por favor acceder al siguiente enlace:
@@ -22,10 +21,6 @@ Para visualizar el Product Backlog, por favor acceder al siguiente enlace:
 
 ![image](https://user-images.githubusercontent.com/78182551/138580566-ed2ad903-b244-484b-b7c7-728a5b31fbcf.png)
 
-  
-### Estimación de Esfuerzo
----
-  
 
 ### Diseño UX/UI
 ---
