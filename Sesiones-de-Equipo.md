@@ -5,7 +5,7 @@
   
 ### Semana 2
 ---
-
+[Cierre Inception](https://youtu.be/AfZwYrzJjTE)
   
 ### Semana 3
 ---
