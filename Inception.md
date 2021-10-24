@@ -38,3 +38,5 @@ _**Para navegar en nuestro prototipo, da clic en este enlace:**_
 
 ### Retrospectiva
 ---
+![image](https://user-images.githubusercontent.com/78182551/138580792-56f71ada-6b82-48cc-9681-0519ee72c155.png)
+
