@@ -2,7 +2,7 @@
 ### Pasos para acceder correctamente al tablero
 1. Para la gestión de este proyecto mediante metodología ágil se empleo un plugin de ZenHub.
 2. Se debe descargar la siguiente extensión https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd/related
-3. Después de instalar correctamente el plugin, debe actualizar la pagina para que sea visible la pestaña del plugin ZenHub
+3. Después de instalar correctamente el plugin, debe actualizar la página para que sea visible la pestaña del plugin ZenHub
 4. Ingresar a la pestaña ZenHub donde podrá visualizar toda la información del tablero con sus respectivas tareas.
 
 
