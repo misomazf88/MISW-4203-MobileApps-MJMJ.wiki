@@ -17,6 +17,7 @@
 
 ### Backlog
 ---
+Para visualizar el Product Backlog, por favor acceder al siguiente enlace:
 [Board](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/wiki#workspaces/miso-61743116bbdac10012aac069/board?repos=416988385)
 
 ![image](https://user-images.githubusercontent.com/78182551/138580566-ed2ad903-b244-484b-b7c7-728a5b31fbcf.png)
