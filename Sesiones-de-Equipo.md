@@ -9,7 +9,7 @@
   
 ### Semana 3
 ---
-
+[Touch Point](https://youtu.be/qUfSN31XElY)
   
 ### Semana 4
 ---
