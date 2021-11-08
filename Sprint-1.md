@@ -8,7 +8,7 @@
 
 ### Archivo APK
 En el siguiente enlace se puede descargar el apk disponible para la primera versión de la aplicación móvil "Vinilos":
-[VinilosV1.0.0.zip](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7494101/VinilosV1.0.0.zip)
+https://uniandes-my.sharepoint.com/:u:/g/personal/j_zamudiop_uniandes_edu_co/EaNzOAJ8wP9Budl7KNKV_4QB5Xf1itRtRuo-qSOFxEcOGA?e=PyCXaS
 
 
 ### Readme
