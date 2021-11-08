@@ -27,29 +27,47 @@ En el siguiente enlace se puede descargar el apk disponible para la primera vers
 (Escenarios de pruebas E2E)
 
 **1. Navegar pestaña álbumes**
+
 Paso 1: iniciar la aplicación móvil
+
 Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
 Paso 3: Seleccionar el botón de visitante
 
 **2. Navegar entre pestañas**
+
 Paso 1: iniciar la aplicación móvil
+
 Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
 Paso 3: Seleccionar el botón de visitante
+
 Paso 4: Dar clic en la pestaña de artistas
+
 Paso 5: Dar clic en la pestaña de coleccionistas
 
 **3. Devolverse a la pestaña de configuración inicial**
+
 Paso 1: iniciar la aplicación móvil
+
 Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
 Paso 3: Seleccionar el botón de visitante
+
 Paso 4: Dar clic en el botón con el icono "close"
 
 **4. Dar clic en un álbum**
+
 Paso 1: Iniciar la aplicación móvil
+
 Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
 Paso 3: Seleccionar el botón de visitante
+
 Paso 4: Dar clic en algún componente del ReciclerView
+
 Paso 5: Visualizar la pantalla de detalle álbum
+
 Paso 6: Devolverse a la pantalla de consulta de todos los álbumes
 
 [Resultado pruebas automatizadas HU-01](https://youtu.be/etQof8Njak4)
@@ -58,25 +76,41 @@ Paso 6: Devolverse a la pantalla de consulta de todos los álbumes
 (Escenarios de pruebas E2E)
 
 **1. Navegar pestaña Artistas**
+
 Paso 1: Iniciar la aplicación móvil
+
 Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
 Paso 3: Seleccionar el botón de coleccionista
+
 Paso 4: Dar clic en la pestaña Artista
 
 **2. Devolverse a la pestaña de configuración inicial**
+
 Paso 1: Iniciar la aplicación móvil
+
 Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
 Paso 3: Seleccionar el botón de coleccionista
+
 Paso 4: Dar clic en la pestaña Artista
+
 Paso 5: Dar clic en el botón con el icono "close"
 
 **3. Dar clic en un artista**
+
 Paso 1: Iniciar la aplicación móvil
+
 Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
 Paso 3: Seleccionar el botón de coleccionista
+
 Paso 4: Dar clic en la pestaña Artista
+
 Paso 5: Dar clic en algún componente del ReciclerView
+
 Paso 6: Visualizar la pantalla de detalle artista
+
 Paso 7: Devolverse a la pantalla de consulta de todos los artistas
 
 [Resultado pruebas automatizadas HU-03](https://youtu.be/V0SbE0kcM7Y)
