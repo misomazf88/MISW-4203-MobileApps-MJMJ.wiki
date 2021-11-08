@@ -1,18 +1,14 @@
 ### Estrategia de Pruebas
 ---
-
+[Documento Estrategia de Pruebas](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7494596/Estrategia.de.Pruebas_Vinilos2.pdf)
   
 ### Artefactos de Pruebas 
 ---
-  
+
 
 ### Archivo APK
 En el siguiente enlace se puede descargar el apk disponible para la primera versión de la aplicación móvil "Vinilos":
 https://uniandes-my.sharepoint.com/:u:/g/personal/j_zamudiop_uniandes_edu_co/EaNzOAJ8wP9Budl7KNKV_4QB5Xf1itRtRuo-qSOFxEcOGA?e=PyCXaS
-
-
-### Readme
----
 
 
 ### Diseño/Arquitectura
@@ -23,7 +19,10 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_zamudiop_uniandes_edu_co/EaN
 #### Diagrama de contexto
 ![image](https://user-images.githubusercontent.com/78182551/140685029-8f2a22b0-370b-412c-a40e-221053c89aa8.png)
 
-#### Diagrama de contexto
+#### Diagrama de información
+![image](https://user-images.githubusercontent.com/78182551/140691131-af6e0d90-a5a8-4269-9b0f-35d3262e8608.png)
+
+#### Diagrama de información
 ![image](https://user-images.githubusercontent.com/78182551/140685058-e776f6c2-2c45-48d0-b619-fd0f7f4fdda8.png)
 
 ### Retrospectiva
