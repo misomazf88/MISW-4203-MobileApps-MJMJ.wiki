@@ -4,7 +4,34 @@
   
 ### Artefactos de Pruebas 
 ---
+HU-01 Consultar Catalogo de Álbumes 
+(Escenarios de pruebas E2E)
 
+**1. Navegar pestaña álbumes**
+Paso 1: iniciar la aplicación móvil
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+Paso 3: Seleccionar el botón de visitante
+
+**2. Navegar entre pestañas**
+Paso 1: iniciar la aplicación móvil
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+Paso 3: Seleccionar el botón de visitante
+Paso 4: Dar clic en la pestaña de artistas
+Paso 5: Dar clic en la pestaña de coleccionistas
+
+**3. Devolverse a la pestaña de configuración inicial**
+Paso 1: iniciar la aplicación móvil
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+Paso 3: Seleccionar el botón de visitante
+Paso 4: Dar clic en el botón con el icono "close"
+
+**4. Dar clic en un álbum**
+Paso 1: Iniciar la aplicación móvil
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+Paso 3: Seleccionar el botón de visitante
+Paso 4: Dar clic en algún componente del ReciclerView
+Paso 5: Visualizar la pantalla de detalle álbum
+Paso 6: Devolverse a la pantalla de consulta de todos los álbumes
 
 ### Archivo APK
 En el siguiente enlace se puede descargar el apk disponible para la primera versión de la aplicación móvil "Vinilos":
