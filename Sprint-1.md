@@ -17,7 +17,14 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_zamudiop_uniandes_edu_co/EaN
 
 ### Diseño/Arquitectura
 ---
+#### Diagrama de Componentes
+![image](https://user-images.githubusercontent.com/78182551/140684987-08ce5126-b955-4573-9e78-c01356a460e8.png)
 
+#### Diagrama de contexto
+![image](https://user-images.githubusercontent.com/78182551/140685029-8f2a22b0-370b-412c-a40e-221053c89aa8.png)
+
+#### Diagrama de contexto
+![image](https://user-images.githubusercontent.com/78182551/140685058-e776f6c2-2c45-48d0-b619-fd0f7f4fdda8.png)
 
 ### Retrospectiva
 ---
