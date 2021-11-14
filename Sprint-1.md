@@ -119,3 +119,5 @@ Paso 7: Devolverse a la pantalla de consulta de todos los artistas
 ### Retrospectiva
 ---
 [Retrospectiva Sprint 1](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo23-202120/files/7533152/Retrospectiva_sprint1.pptx)
+
+![image](https://user-images.githubusercontent.com/78182551/141666863-96d0e04b-c0f2-4318-ad24-8ea16a20c81c.png)
