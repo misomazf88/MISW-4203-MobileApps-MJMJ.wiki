@@ -10,7 +10,7 @@ En el siguiente enlace se puede descargar el apk disponible para la primera vers
 #### Diagrama de contexto
 ![image](https://user-images.githubusercontent.com/78182551/140685029-8f2a22b0-370b-412c-a40e-221053c89aa8.png)
 
-#### Diagrama de información
+#### Diagrama de dominio
 ![image](https://user-images.githubusercontent.com/78182551/140691131-af6e0d90-a5a8-4269-9b0f-35d3262e8608.png)
 
 #### Diagrama de información
