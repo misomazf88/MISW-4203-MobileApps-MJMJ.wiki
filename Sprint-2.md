@@ -12,6 +12,111 @@
 
 ### Artefactos de Pruebas
 ---
+#### **HU-02 Consultar la información detallada de un álbum**
+(Escenarios de pruebas E2E)
+
+**1. Navegar pestaña álbumes**
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de visitante
+
+Paso 4: Dar clic en la pestaña de álbumes
+
+**2. Ver el detalle de un álbum**
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de visitante
+
+Paso 4: Dar clic en algún componente del ReciclerView
+
+Paso 5: Visualizar la pantalla de detalle álbum
+
+**4. Dar clic en un álbum**
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de visitante
+
+Paso 4: Dar clic en algún componente del ReciclerView
+
+Paso 5: Visualizar la pantalla de detalle álbum
+
+Paso 6: Navegar en el detalle del álbum
+
+Paso 7: Devolverse a la pantalla de consulta de todos los álbumes
+
+[Resultado pruebas automatizadas HU-02]()
+
+#### **HU-04 Consultar la información detallada un artista**
+(Escenarios de pruebas E2E)
+
+1. Navegar pestaña Artistas
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de coleccionista
+
+Paso 4: Dar clic en la pestaña Artista
+
+2. Dar clic en un artista
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de coleccionista
+
+Paso 4: Dar clic en la pestaña Artista
+
+Paso 5: Dar clic en algún componente del ReciclerView
+
+Paso 6: Visualizar la pantalla de detalle artista
+
+Paso 7: Navegar en el detalle de un artista
+
+Paso 8: Devolverse a la pantalla de consulta de todos los artistas
+
+#### **HU-05 Consultar listado de coleccionistas**
+(Escenarios de pruebas E2E)
+
+1. Navegar pestaña Coleccionistas
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de Visitante
+
+Paso 4: Dar clic en la pestaña coleccionista
+
+2. Dar clic en un coleccionista
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de visitante
+
+Paso 4: Dar clic en la pestaña Coleccionista
+
+Paso 5: Dar clic en algún componente del ReciclerView
+
+Paso 6: Visualizar la pantalla de listado de coleccionistas
+
+Paso 7: Navegar en el listado
+
+Paso 8: Devolverse a la pantalla de consulta de todos los coleccionistas
+
 
 ### Estrategia de Pruebas
 ---
