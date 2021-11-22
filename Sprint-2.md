@@ -61,7 +61,7 @@ Se puede observar que el inicio de la aplicación le consume hasta 73 MB de la m
 #### **HU-02 Consultar la información detallada de un álbum**
 (Escenarios de pruebas E2E)
 
-**1. Navegar pestaña álbumes**
+**1. Dar clic a un álbum con canciones**
 
 Paso 1: Iniciar la aplicación móvil
 
@@ -69,21 +69,15 @@ Paso 2: Esperar que aparezca la pantalla de configuración inicial
 
 Paso 3: Seleccionar el botón de visitante
 
-Paso 4: Dar clic en la pestaña de álbumes
-
-**2. Ver el detalle de un álbum**
-
-Paso 1: Iniciar la aplicación móvil
-
-Paso 2: Esperar que aparezca la pantalla de configuración inicial
-
-Paso 3: Seleccionar el botón de visitante
-
-Paso 4: Dar clic en algún componente del ReciclerView
+Paso 4: Dar clic en algún componente del ReciclerView en la posición 0.
 
 Paso 5: Visualizar la pantalla de detalle álbum
 
-**4. Dar clic en un álbum**
+Paso 6: Esperar 3 segundos
+
+Paso 7: Se devuelve a la pantalla principal
+
+**2. Dar clic en un álbum sin canciones**
 
 Paso 1: Iniciar la aplicación móvil
 
@@ -91,20 +85,19 @@ Paso 2: Esperar que aparezca la pantalla de configuración inicial
 
 Paso 3: Seleccionar el botón de visitante
 
-Paso 4: Dar clic en algún componente del ReciclerView
+Paso 4: Dar clic en algún componente del ReciclerView en la posición 1.
 
 Paso 5: Visualizar la pantalla de detalle álbum
 
-Paso 6: Navegar en el detalle del álbum
+Paso 6: Esperar 3 segundos
 
-Paso 7: Devolverse a la pantalla de consulta de todos los álbumes
+Paso 7: Se devuelve a la pantalla principal
 
-[Resultado pruebas automatizadas HU-02]()
 
 #### **HU-04 Consultar la información detallada un artista**
 (Escenarios de pruebas E2E)
 
-1. Navegar pestaña Artistas
+1. Dar clic en un artista
 
 Paso 1: Iniciar la aplicación móvil
 
@@ -114,28 +107,18 @@ Paso 3: Seleccionar el botón de coleccionista
 
 Paso 4: Dar clic en la pestaña Artista
 
-2. Dar clic en un artista
-
-Paso 1: Iniciar la aplicación móvil
-
-Paso 2: Esperar que aparezca la pantalla de configuración inicial
-
-Paso 3: Seleccionar el botón de coleccionista
-
-Paso 4: Dar clic en la pestaña Artista
-
-Paso 5: Dar clic en algún componente del ReciclerView
+Paso 5: Dar clic en algún componente del ReciclerView posición 0
 
 Paso 6: Visualizar la pantalla de detalle artista
 
-Paso 7: Navegar en el detalle de un artista
+Paso 7: Esperar 3 segundos
 
 Paso 8: Devolverse a la pantalla de consulta de todos los artistas
 
 #### **HU-05 Consultar listado de coleccionistas**
 (Escenarios de pruebas E2E)
 
-1. Navegar pestaña Coleccionistas
+1. Navegar pestaña Coleccionistas como visitante
 
 Paso 1: Iniciar la aplicación móvil
 
@@ -157,12 +140,65 @@ Paso 4: Dar clic en la pestaña Coleccionista
 
 Paso 5: Dar clic en algún componente del ReciclerView
 
-Paso 6: Visualizar la pantalla de listado de coleccionistas
+Paso 6: Visualizar el listado del coleccionista
 
-Paso 7: Navegar en el listado
+Paso 7: Esperar un segundo
 
-Paso 8: Devolverse a la pantalla de consulta de todos los coleccionistas
+Paso 8: Devolverse a la pantalla principal
 
+3. Dar clic en botón de navegación hacia atrás
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de visitante
+
+Paso 4: Dar clic en la pestaña Coleccionista
+
+Paso 5: Dar clic sobre el icono Close
+
+4. Navegar pestaña Coleccionistas como coleccionista
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de Coleccionista
+
+Paso 4: Dar clic en la pestaña coleccionista
+
+5. Crear un álbum
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de Coleccionista
+
+Paso 4: Dar clic en la pestaña coleccionista
+
+Paso 5: Dar clic en el botón de crear álbum
+
+Paso 6: Esperar un segundo y visualizar la plantilla por default
+
+Paso 7: Devolverse a la pantalla principal
+
+6. Asociar canciones a un álbum
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de Coleccionista
+
+Paso 4: Dar clic en la pestaña coleccionista
+
+Paso 5: Dar clic en el botón de asociar cancionees
+
+Paso 6: Esperar un segundo y visualizar la plantilla por default
+
+Paso 7: Devolverse a la pantalla principal
 
 ### Estrategia de Pruebas
 ---
