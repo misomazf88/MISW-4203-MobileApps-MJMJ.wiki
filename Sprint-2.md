@@ -1,8 +1,15 @@
+### Gráfica de velocidad
+---
+
+![image](https://user-images.githubusercontent.com/78182551/142805612-e4cf4a81-5770-4fd4-95ea-2684007ee3cb.png)
+
+![image](https://user-images.githubusercontent.com/78182551/142805675-d56b1782-958e-499d-a580-3c637841017e.png)
+
+
 ### Archivo APK
 ---
 En el siguiente enlace se puede descargar el apk disponible para la segunda versión de la aplicación móvil "Vinilos":
 [Descarga APK](https://uniandes-my.sharepoint.com/:u:/g/personal/j_zamudiop_uniandes_edu_co/ESTGtOYWGllIph-Alt5A81MBxJJuYw9Q39ZvBbObv2LVxQ?e=0exeo2)
-
 
 
 ### Diseño/Arquitectura
