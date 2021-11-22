@@ -123,6 +123,7 @@ Paso 8: Devolverse a la pantalla de consulta de todos los coleccionistas
 
 ### Estrategia de Pruebas
 ---
+[Estrategia de Pruebas Vinilos Sprint 2](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7578389/Estrategia.de.Pruebas_Vinilos2.pdf)
 
 ### Retrospectiva
 ---
