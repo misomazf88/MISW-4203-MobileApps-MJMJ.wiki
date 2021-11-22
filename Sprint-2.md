@@ -12,6 +12,21 @@ En el siguiente enlace se puede descargar el apk disponible para la segunda vers
 [Descarga APK](https://uniandes-my.sharepoint.com/:u:/g/personal/j_zamudiop_uniandes_edu_co/ESTGtOYWGllIph-Alt5A81MBxJJuYw9Q39ZvBbObv2LVxQ?e=0exeo2)
 
 
+### Micro Optimizaciones
+---
+
+**Técnica Caching** (Shared preferences)
+
+Se utilizó esta técnica para mejorar el consumo de memoria RAM, en donde la utilizamos para identificar el tipo de usuario que esta utilizando la aplicación (Visitante y/o Coleccionista)
+
+**Co-rutinas**
+
+En esta técnica la utilizamos para realizar todas las solicitudes al Api-Rest, donde se obtuvo mejor rendimiento en las CPU
+
+**Linter**
+
+En esta técnica se realizó la validación de código de forma estática, el tipo y estructura de datos utilizados en la aplicación. Se puede validar en los **_Actions_** del repositorio, ya que implementamos un Pipe Line de automatización que nos permite ahorrar tiempo en la validación de código de forma estatica. 
+
 ### Diseño/Arquitectura
 ---
 #### Diagrama de Paquetes
