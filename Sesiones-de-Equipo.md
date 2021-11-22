@@ -21,7 +21,7 @@
   
 ### Semana 6
 ---
-
+[Cierre Sprint 2](https://youtu.be/bwqvZFWzWF0)
   
 ### Semana 7
 ---
