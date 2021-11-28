@@ -206,5 +206,9 @@ Paso 7: Devolverse a la pantalla principal
 
 ### Retrospectiva
 ---
+[Retrospectiva Sprint 2](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7612753/Retrospectiva_sprint2.pptx)
+
+![image](https://user-images.githubusercontent.com/78182551/143727777-f834d9fb-b7f4-485a-9bb7-5d3d053e2280.png)
+
 
 
