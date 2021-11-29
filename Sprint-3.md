@@ -7,6 +7,7 @@
 
 ### Estrategia de Pruebas
 ---
+[Estrategia de Pruebas Vinilos 3](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7616078/Estrategia.de.Pruebas_Vinilos3.docx)
 
   
 ### Artefactos de Pruebas
@@ -17,12 +18,15 @@
 ---
 
 
-### Readme
----
-
-
 ### Diseño/Arquitectura
 ---
+#### Diagrama de Paquetes
+
+![image](https://user-images.githubusercontent.com/78182551/143819401-debe9469-f8d3-47d5-bba3-56082cb8c94e.png)
+
+#### Diagrama de Información
+
+![image](https://user-images.githubusercontent.com/78182551/143820903-aec97957-b1b9-4bfb-a844-955aca784233.png)
 
 
 ### Retrospectiva
