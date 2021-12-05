@@ -1,14 +1,16 @@
-### Gráfica de velocidad
+### **Gráfica de velocidad**
 ---
 
 ![image](https://user-images.githubusercontent.com/78182551/143726595-c4d0450e-3710-45e1-954b-5f9ec6f361ce.png)
 
 ![image](https://user-images.githubusercontent.com/78182551/143726629-8b1568ed-c3c6-4cd1-933a-3dbcec029b54.png)
 
-### Archivo APK
+### **Archivo APK**
 ---
 
-### Pruebas de usabilidad
+### **Pruebas de Usabilidad**
+
+#### **Pruebas Scanner (Google LLC)**
 
 Consulte el detalle del resultado aqui: [Resultados Usabilidad Vinilos](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7656944/results_Vinilos_2021-12-05-17_22_18.zip)
 
@@ -16,8 +18,9 @@ Consulte el detalle del resultado aqui: [Resultados Usabilidad Vinilos](https://
 
 ![image](https://user-images.githubusercontent.com/78182551/144766858-b1c7f77c-2892-492d-81e6-ff7c132b8c81.png)  ![image](https://user-images.githubusercontent.com/78182551/144766880-db64f5a0-237f-4d30-a541-157e5b6dfb69.png)  ![image](https://user-images.githubusercontent.com/78182551/144766911-476807c0-7192-46f6-b3d9-4dcec4a0a943.png)
 
+#### **Pruebas TalkBack**
 
-
+_Se realizaron pruebas en diferentes dispositivos con la herramienta TalkBack de android y se comprobó que las etiquetas de los elementos están correctamente asignadas en el código y son acordes a las propiedades de cada uno de ellos._
 
 ### Estrategia de Pruebas
 ---
