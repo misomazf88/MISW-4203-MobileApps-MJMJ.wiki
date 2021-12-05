@@ -8,6 +8,17 @@
 ### Archivo APK
 ---
 
+### Pruebas de usabilidad
+
+Consulte el detalle del resultado aqui: [Resultados Usabilidad Vinilos](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7656944/results_Vinilos_2021-12-05-17_22_18.zip)
+
+![image](https://user-images.githubusercontent.com/78182551/144766745-706344de-f9c0-40da-ba60-e2615559980f.png)  ![image](https://user-images.githubusercontent.com/78182551/144766754-6d230560-109f-449a-81dd-02ef0b5aebef.png)  ![image](https://user-images.githubusercontent.com/78182551/144766724-acb30201-3dca-477d-b7c2-bfc10e267bdc.png)
+
+![image](https://user-images.githubusercontent.com/78182551/144766858-b1c7f77c-2892-492d-81e6-ff7c132b8c81.png)  ![image](https://user-images.githubusercontent.com/78182551/144766880-db64f5a0-237f-4d30-a541-157e5b6dfb69.png)  ![image](https://user-images.githubusercontent.com/78182551/144766911-476807c0-7192-46f6-b3d9-4dcec4a0a943.png)
+
+
+
+
 ### Estrategia de Pruebas
 ---
 [Estrategia de Pruebas Vinilos 3](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7616078/Estrategia.de.Pruebas_Vinilos3.docx)
