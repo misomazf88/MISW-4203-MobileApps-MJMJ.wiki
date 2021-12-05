@@ -40,7 +40,7 @@ Paso 8: Se devuelve a la pantalla principal
 #### **HU-07 - Crear un álbum**
 (Escenarios de pruebas E2E)
 
-1. Dar clic en el botón crear álbum
+**1. Dar clic en el botón crear álbum**
 
 Paso 1: Iniciar la aplicación móvil
 
@@ -52,7 +52,7 @@ Paso 4: Dar clic en la pestaña Coleccionista
 
 Paso 5. Dar clic en el botón Crear álbum
 
-2. Ingresar imagen del álbum
+**2. Ingresar imagen del álbum**
 
 Paso 1. Dar clic en el ImageView
 
@@ -60,7 +60,7 @@ Paso 2. Buscar la imagen del albúm
 
 Paso 3. Aceptar la imagen
 
-3. Ingresar datos del álbum
+**3. Ingresar datos del álbum**
 
 Paso 1: Dar clic en el campo Nombre del álbum
 
@@ -78,7 +78,7 @@ Paso 7: Dar clic en el campo Casa Discografica
 
 Paso 8: Ingresar el nombre de la disquera que lanzó el álbum
 
-3. Confirmar creación del álbum
+**4. Confirmar creación del álbum**
 
 Paso 1: Dar clic en el botón crear álbum
  
@@ -86,7 +86,7 @@ Paso 1: Dar clic en el botón crear álbum
 #### **HU-08 - Asociar tracks con un álbum**
 (Escenarios de pruebas E2E)
 
-1. Dar clic en el botón Asociar canciones
+**1. Dar clic en el botón Asociar canciones**
 
 Paso 1: Iniciar la aplicación móvil
 
@@ -98,7 +98,7 @@ Paso 4: Dar clic en la pestaña Coleccionista
 
 Paso 5. Dar clic en el botón Asociar Canciones
 
-2. Ingresar los datos de la canción
+**2. Ingresar los datos de la canción**
 
 Paso 1: Dar clic en el scroll down
 
@@ -112,7 +112,7 @@ Paso 5: Dar clic en el campo Duración de la canción
 
 Paso 6: Ingresar el valor correspondiente
 
-3. Confirmar la asociación de la canción
+**3. Confirmar la asociación de la canción**
 
 Paso 1: Dar clic en el botón Asociar Canciones
 
