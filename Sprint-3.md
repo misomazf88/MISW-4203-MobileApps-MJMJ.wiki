@@ -1,5 +1,7 @@
 ### **Archivo APK**
 ---
+En el siguiente enlace se puede descargar el apk disponible para la segunda versión de la aplicación móvil "Vinilos":
+[Descarga APK](https://uniandes-my.sharepoint.com/:u:/r/personal/j_zamudiop_uniandes_edu_co/Documents/APLICACIONES%20MOVILES/APKs/VinilosV3.0.0.apk?csf=1&web=1&e=S8dqKG)
 
 ### **Pruebas de Usabilidad**
 
