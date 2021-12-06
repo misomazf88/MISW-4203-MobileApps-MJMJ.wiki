@@ -1,10 +1,3 @@
-### **Gráfica de velocidad**
----
-
-![image](https://user-images.githubusercontent.com/78182551/143726595-c4d0450e-3710-45e1-954b-5f9ec6f361ce.png)
-
-![image](https://user-images.githubusercontent.com/78182551/143726629-8b1568ed-c3c6-4cd1-933a-3dbcec029b54.png)
-
 ### **Archivo APK**
 ---
 
@@ -21,6 +14,16 @@ Consulte el detalle del resultado aqui: [Resultados Usabilidad Vinilos](https://
 #### **Pruebas TalkBack**
 
 _Se realizaron pruebas en diferentes dispositivos con la herramienta TalkBack de android y se comprobó que las etiquetas de los elementos están correctamente asignadas en el código y son acordes a las propiedades de cada uno de ellos._
+
+
+### **Pruebas de Reconocimiento**
+
+#### **Pruebas ADB**
+
+El resultado de las pruebas de reconocimiento ADB fueron satisfactorias, el monkey no encontró errores criticos de la aplicación. 
+
+![image](https://user-images.githubusercontent.com/78182551/144771841-90447019-83f9-47be-9a6c-43eb440b1d2b.png)
+
 
 ### Estrategia de Pruebas
 ---
@@ -141,6 +144,13 @@ Paso 1: Dar clic en el botón Asociar Canciones
 
 ![image](https://user-images.githubusercontent.com/78182551/143820903-aec97957-b1b9-4bfb-a844-955aca784233.png)
 
+
+### **Gráfica de velocidad**
+---
+
+![image](https://user-images.githubusercontent.com/78182551/143726595-c4d0450e-3710-45e1-954b-5f9ec6f361ce.png)
+
+![image](https://user-images.githubusercontent.com/78182551/143726629-8b1568ed-c3c6-4cd1-933a-3dbcec029b54.png)
 
 ### Retrospectiva
 ---
