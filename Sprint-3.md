@@ -60,7 +60,7 @@ En esta técnica se realizó la validación de código de forma estática, el ti
 #### **HU-06 - Consultar la información detallada de coleccionista**
 (Escenarios de pruebas E2E)
 
-**1. Dar clic sobre el nombre de un coleccionista**
+**1. Dar clic sobre el nombre de un coleccionista con álbumes y artistas**
 
 Paso 1: Iniciar la aplicación móvil
 
@@ -76,7 +76,43 @@ Paso 6: Dar clic sobre el nombre de un coleccionista
 
 Paso 7: Visualizar el detalle de la información asociada al coleccionista, datos personales, álbumes y artistas
 
-Paso 8: Se devuelve a la pantalla principal
+Paso 8: Dar clic sobre artista
+
+Paso 9: Esperar 500 milisegundos
+
+Paso 10: Volver a la pantalla detalle del coleccionista
+
+Paso 11: Dar clic sobre el álbum 
+
+Paso 12: Esperar 500 milisegundos 
+
+Paso 13: Volver a la pantalla detalle del coleccionista
+
+Paso 14: Volver a la pantalla Listado de Coleccionistas
+
+**2. Dar clic sobre el nombre de un coleccionista con álbumes**
+
+Paso 1: Iniciar la aplicación móvil
+
+Paso 2: Esperar que aparezca la pantalla de configuración inicial
+
+Paso 3: Seleccionar el botón de visitante
+
+Paso 4: Dar clic en la pestaña coleccionista.
+
+Paso 5: Visualizar el listado de coleccionistas
+
+Paso 6: Dar clic sobre el nombre de un coleccionista
+
+Paso 7: Visualizar el detalle de la información asociada al coleccionista, datos personales, álbumes y artistas
+
+Paso 8: Dar clic sobre el álbum 
+
+Paso 9: Esperar 500 milisegundos 
+
+Paso 10: Volver a la pantalla detalle del coleccionista
+
+Paso 11: Volver a la pantalla Listado de Coleccionistas
 
 
 #### **HU-07 - Crear un álbum**
