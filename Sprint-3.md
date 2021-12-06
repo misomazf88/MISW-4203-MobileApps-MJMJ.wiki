@@ -196,6 +196,27 @@ Paso 6: Ingresar el valor correspondiente
 
 Paso 1: Dar clic en el botón Asociar Canciones
 
+### Reporte de Perfilamiento de la App
+
+_**Dispositivo 1: Tablet Samsung Galaxy A10.1**_
+
+Se puede observar que el inicio de la aplicación le consume hasta 152 MB de la memoria RAM y casi un 23% de CPU disponible. Posteriormente, se reduce su consumo de CPU a 0% y baja la RAM a 120 MB, lo cual nos indica que fue liberada memoria de forma correcta, por ultimo, se concluye que al realizar peticiones HTTP a nuestra Api Rest, se incrementa un poco el consumo de RAM a 125 MB y CPU a un 8%, e inmediatamente se estabiliza el consumo dándonos a entender que la aplicación esta manejando de forma correcta las peticiones en segundo plano.
+
+![Dispositivo 1: Tablet Samsung Galaxy A10.1](https://user-images.githubusercontent.com/78182551/142806722-150e32fe-d231-4758-a8c2-3064adfb9e09.jpeg)
+ 
+
+_**Dispositivo 2: Moto G8 Plus**_
+
+Se puede observar que el inicio de la aplicación le consume hasta 94 MB de la memoria RAM y casi un 12% de CPU disponible. Posteriormente, se reduce su consumo de CPU a 0% y baja la RAM a 140 MB, lo cual nos indica que fue liberada memoria de forma correcta, por ultimo, se concluye que al realizar peticiones HTTP a nuestra Api Rest, se incrementa un poco el consumo de RAM a 150 MB y CPU a un 17%, e inmediatamente se estabiliza el consumo dándonos a entender que la aplicación esta manejando de forma correcta las peticiones en segundo plano. 
+
+![Dispositivo 2: Moto G8 Plus](https://user-images.githubusercontent.com/78182551/142808390-d33444c8-edac-466e-af6b-0110a8f3e856.png)
+
+_**Dispositivo 3: Samsung J8**_
+
+Se puede observar que el inicio de la aplicación le consume hasta 73 MB de la memoria RAM y casi un 38% de CPU disponible. Posteriormente, se reduce su consumo de CPU a 0% y baja la RAM a 108 MB, lo cual nos indica que fue liberada memoria de forma correcta, por ultimo, se concluye que al realizar peticiones HTTP a nuestra Api Rest, se incrementa un poco el consumo de RAM a 116 MB y CPU a un 10%, e inmediatamente se estabiliza el consumo dándonos a entender que la aplicación esta manejando de forma correcta las peticiones en segundo plano. 
+
+![Dispositivo 3: Samsung J8](https://user-images.githubusercontent.com/78182551/142809056-89309654-0abc-477a-9ea7-673cc1beb309.jpeg)
+
 
 ### Diseño/Arquitectura
 ---
