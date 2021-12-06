@@ -24,6 +24,16 @@ El resultado de las pruebas de reconocimiento ADB fueron satisfactorias, el monk
 
 ![image](https://user-images.githubusercontent.com/78182551/144771841-90447019-83f9-47be-9a6c-43eb440b1d2b.png)
 
+#### **Pruebas Firebase**
+ 
+_En el resultado de las pruebas ejecutadas con Firebase, se encontraron algunos elementos con problemas de compatibilidad que podrían ser mejorados. A continuación una muestra de los resultados obtenidos: _
+
+![image](https://user-images.githubusercontent.com/78182551/144774236-5257c9dc-78ea-49ce-9411-029a0c77679d.png)
+
+![image](https://user-images.githubusercontent.com/78182551/144774137-05a3d23c-9b62-4938-9210-89651da2ed57.png)
+
+![image](https://user-images.githubusercontent.com/78182551/144774767-ff04e597-bc4e-4c17-8da2-4f921c2b20b6.png)
+
 
 ### Estrategia de Pruebas
 ---
