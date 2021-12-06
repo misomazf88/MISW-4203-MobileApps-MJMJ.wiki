@@ -15,7 +15,6 @@ Consulte el detalle del resultado aqui: [Resultados Usabilidad Vinilos](https://
 
 _Se realizaron pruebas en diferentes dispositivos con la herramienta TalkBack de android y se comprobó que las etiquetas de los elementos están correctamente asignadas en el código y son acordes a las propiedades de cada uno de ellos._
 
-
 ### **Pruebas de Reconocimiento**
 
 #### **Pruebas ADB**
@@ -38,7 +37,24 @@ _En el resultado de las pruebas ejecutadas con Firebase, se encontraron algunos 
 ### Estrategia de Pruebas
 ---
 [Estrategia de Pruebas Vinilos 3](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7657815/Estrategia.de.Pruebas_Vinilos3.docx)
-  
+
+### Micro Optimizaciones
+---
+En el siguiente archivo se puede encontrar el reporte del pipeline del linter: [Lint Report](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7657827/lint.html.6.zip)
+
+
+**Técnica Caching** (Shared preferences)
+
+Se utilizó esta técnica para mejorar el consumo de memoria RAM, en donde la utilizamos para identificar el tipo de usuario que esta utilizando la aplicación (Visitante y/o Coleccionista)
+
+**Co-rutinas**
+
+En esta técnica la utilizamos para realizar todas las solicitudes al Api-Rest, donde se obtuvo mejor rendimiento en las CPU
+
+**Linter**
+
+En esta técnica se realizó la validación de código de forma estática, el tipo y estructura de datos utilizados en la aplicación. Se puede validar en los **_Actions_** del repositorio, ya que implementamos un Pipe Line de automatización que nos permite ahorrar tiempo en la validación de código de forma estatica.   
+
 ### Artefactos de Pruebas
 ---
 #### **HU-06 - Consultar la información detallada de coleccionista**
