@@ -37,7 +37,7 @@ _En el resultado de las pruebas ejecutadas con Firebase, se encontraron algunos 
 
 ### Estrategia de Pruebas
 ---
-[Estrategia de Pruebas Vinilos 3](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7657410/Estrategia.de.Pruebas_Vinilos3.docx)
+[Estrategia de Pruebas Vinilos 3](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7657815/Estrategia.de.Pruebas_Vinilos3.docx)
   
 ### Artefactos de Pruebas
 ---
