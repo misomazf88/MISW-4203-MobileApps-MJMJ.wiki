@@ -38,7 +38,7 @@ _En el resultado de las pruebas ejecutadas con Firebase, se encontraron algunos 
 ---
 [Estrategia de Pruebas Vinilos 3](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7657815/Estrategia.de.Pruebas_Vinilos3.docx)
 
-### Micro Optimizaciones
+### Micro Optimizaciones y Buenas Prácticas
 ---
 En el siguiente archivo se puede encontrar el reporte del pipeline del linter: [Lint Report](https://github.com/misomazf88/MISW-4203-MobileApps-MJMJ/files/7657827/lint.html.6.zip)
 
